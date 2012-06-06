@@ -1,0 +1,1 @@
+Currently the documentation for this package is available on the [Shopify Wiki](http://wiki.shopify.com/Shopify_App_Development#.E2.80.9CI.E2.80.99m_a_Python_developer.E2.80.9D), which includes a page on [Using the Shopify Python API](http://wiki.shopify.com/Using_the_shopify_python_api).
